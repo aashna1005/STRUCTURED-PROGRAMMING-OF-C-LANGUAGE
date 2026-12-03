@@ -11,11 +11,11 @@ int main(){
         printf("%d\n",n);
     }
     while(n>=6);
-    // if(n<=6){
-    //     printf("correct");
-    // }else {
-    //     printf("wrong");
-    // }
+     if(n<=6){
+         printf("correct");
+     }else {
+         printf("wrong");
+     }
     
     return 0;
 }
